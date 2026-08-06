@@ -21,6 +21,7 @@ describe("embedding hub routes", () => {
       "embedding/get-started/sso-setup",
       "embedding/security",
       "embedding/authentication",
+      "embedding/permissions",
     ]);
   });
 
