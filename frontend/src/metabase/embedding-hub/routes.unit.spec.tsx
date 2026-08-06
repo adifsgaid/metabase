@@ -22,6 +22,7 @@ describe("embedding hub routes", () => {
       "embedding/security",
       "embedding/authentication",
       "embedding/permissions",
+      "embedding/tenancy",
     ]);
   });
 
