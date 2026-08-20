@@ -23,6 +23,13 @@
 
     <base href="{{{baseHref}}}" />
 
+    <!--
+      Preload hints for the page this URL renders, written per request by
+      metabase.server.routes.index. Kept after <base href>, which they resolve
+      against, and before the inline JSON, which is large enough to delay them.
+    -->
+    {{{routePreloads}}}
+
     <script type="application/json" id="_metabaseBootstrap">
       {{{bootstrapJSON}}}
     </script>
